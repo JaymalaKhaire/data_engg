@@ -28,7 +28,7 @@ It uses tools like **Apache Airflow, Python, Kafka, Zookeeper, Spark, and Cassan
 
 ## 🏗️ Architecture
 
-![Streaming Architecture](docs/images/streaming_architecture_top_down.png)
+![Streaming Architecture](/mnt/c/Users/JaymalaKhaire/Downloads/streaming_architecture_top_down.png" docs/images/streaming_architecture_top_down.png)
 
 ---
 
